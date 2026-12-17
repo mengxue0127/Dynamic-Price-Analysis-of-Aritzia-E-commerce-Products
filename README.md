@@ -10,10 +10,8 @@ This project analyzes temporal price changes in Aritzia's online product catalog
 3. Are there identifiable patterns that can help consumers determine the best time to buy?
 
 ## Team Members
+Name: Mengxue Li
 
-| Name | USC Email | USC ID |
-|------|-----------|--------|
-|Mengxue Li|mengxue@usc.edu|6724826910|
 ## Project Structure
 
 ```
